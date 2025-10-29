@@ -97,7 +97,6 @@ const styles = StyleSheet.create({
   },
   buttonContainer: {
     marginTop: 60,
-    gap: 16,
   },
   primaryButton: {
     backgroundColor: '#FF6B00',
@@ -115,6 +114,7 @@ const styles = StyleSheet.create({
     paddingVertical: 16,
     borderRadius: 12,
     alignItems: 'center',
+    marginTop: 16,
   },
   secondaryButtonText: {
     color: '#000000',
@@ -124,6 +124,7 @@ const styles = StyleSheet.create({
   tertiaryButton: {
     paddingVertical: 16,
     alignItems: 'center',
+    marginTop: 16,
   },
   tertiaryButtonText: {
     color: '#8E8E93',
