@@ -222,7 +222,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   categoryCard: {
     width: (width - 52) / 2,
