@@ -122,7 +122,6 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   form: {
-    gap: 20,
   },
   inputContainer: {
     backgroundColor: '#F5F5F7',
@@ -160,7 +159,6 @@ const styles = StyleSheet.create({
   socialButtons: {
     flexDirection: 'row',
     justifyContent: 'center',
-    gap: 16,
   },
   socialButton: {
     width: 56,
@@ -176,7 +174,6 @@ const styles = StyleSheet.create({
   },
   buttonContainer: {
     marginTop: 40,
-    gap: 16,
   },
   loginButton: {
     backgroundColor: '#FF6B00',
