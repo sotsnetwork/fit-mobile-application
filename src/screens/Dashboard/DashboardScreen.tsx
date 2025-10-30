@@ -256,7 +256,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   statCard: {
     width: (width - 52) / 2,
@@ -292,7 +291,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   quickActionButton: {
     width: (width - 60) / 2,
