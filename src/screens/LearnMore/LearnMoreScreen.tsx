@@ -186,7 +186,6 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
   actionButtons: {
-    gap: 12,
   },
   primaryButton: {
     backgroundColor: '#FF6B00',
@@ -226,7 +225,6 @@ const styles = StyleSheet.create({
   },
   relatedTipsContainer: {
     flexDirection: 'row',
-    gap: 12,
   },
   relatedTipCard: {
     flex: 1,
