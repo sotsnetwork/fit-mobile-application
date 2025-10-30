@@ -152,7 +152,6 @@ const styles = StyleSheet.create({
     color: '#8E8E93',
   },
   form: {
-    gap: 20,
   },
   inputContainer: {
     backgroundColor: '#F5F5F7',
@@ -175,7 +174,6 @@ const styles = StyleSheet.create({
   },
   buttonContainer: {
     marginTop: 30,
-    gap: 16,
   },
   createButton: {
     backgroundColor: '#FF6B00',
