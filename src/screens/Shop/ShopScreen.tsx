@@ -321,7 +321,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   productCard: {
     width: (width - 52) / 2,
