@@ -350,7 +350,6 @@ const styles = StyleSheet.create({
   goalsContainer: {
     flexDirection: 'row',
     paddingHorizontal: 20,
-    gap: 12,
   },
   goalCard: {
     flex: 1,
@@ -425,7 +424,6 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   challengeProgress: {
-    gap: 8,
   },
   challengeProgressText: {
     fontSize: 12,
@@ -436,7 +434,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   quickActionButton: {
     width: (width - 60) / 2,
