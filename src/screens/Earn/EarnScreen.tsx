@@ -91,7 +91,6 @@ const styles = StyleSheet.create({
       flexDirection: 'row',
       flexWrap: 'wrap',
       paddingHorizontal: 20,
-      gap: 12,
     },
     quickActionButton: {
       backgroundColor: '#FFFFFF',
@@ -168,7 +167,6 @@ const styles = StyleSheet.create({
       marginBottom: 16,
     },
     opportunityProgress: {
-      gap: 8,
     },
     progressBar: {
       height: 6,
