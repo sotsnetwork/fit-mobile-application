@@ -58,7 +58,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     paddingHorizontal: 20,
-    gap: 12,
   },
   quickActionButton: {
     backgroundColor: '#FFFFFF',
